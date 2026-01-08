@@ -1,0 +1,25 @@
+<!-- Hero -->
+<header class="hero position-relative text-white">
+  <img src="https://plus.unsplash.com/premium_photo-1682656220562-32fde8256295?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bGFuZHNjYXBlJTIwY2l0eXxlbnwwfHwwfHx8MA%3D%3D" alt="City banner" class="hero-bg" />
+  <div class="hero-overlay d-flex flex-column justify-content-center align-items-center text-center">
+    <h1 class="display-5 fw-bold">Research Conferences</h1>
+    <p class="lead mb-1">Join our online events this 2026!</p>
+    <a class="btn btn-warning btn-lg mt-2" routerLink="/join">Early-Bird Registration</a>
+  </div>
+</header>
+
+<!-- Locations -->
+<section class="container py-5">
+  <h2 class="mb-4 text-center">Join our Research Conferences around the Globe!</h2>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-3" *ngFor="let loc of locations">
+      <div class="card h-100 shadow-sm hover-scale">
+        <img [src]="loc.img" class="card-img-top" [alt]="loc.name" />
+        <div class="card-body">
+          <h5 class="card-title">{{ loc.name }}</h5>
+          <p class="card-text">{{ loc.desc }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

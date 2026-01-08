@@ -1,0 +1,48 @@
+<header class="page-hero text-white text-center position-relative">
+  <div class="overlay d-flex flex-column justify-content-center align-items-center text-center px-3">
+    <h1 class="fw-bold mb-2">Our Partners</h1>
+    <p class="mb-4 lead">
+      You can achieve an impressive effect using our animated navbar: transparent at start, colored after scroll.
+    </p>
+    <!-- <button class="btn btn-outline-light btn-lg" (click)="alert('Thank you for your interest in sponsoring!')"> -->
+      Become a Sponsor
+    <!-- </button> -->
+  </div>
+</header>
+
+<section class="container py-5">
+  <h2 class="mb-4 text-center">Below are our Corporate Partners</h2>
+
+  <div class="table-responsive shadow-sm rounded">
+    <table class="table table-hover align-middle mb-0 partners-table">
+      <thead class="table-light">
+        <tr>
+          <th scope="col">Company</th>
+          <th scope="col">Trademark</th>
+          <th scope="col">Sponsorship</th>
+          <th scope="col">Go to Website</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of partners" class="partner-row">
+          <td class="fw-semibold text-dark">{{ p.company }}</td>
+          <td>
+            <img [src]="p.logo" [alt]="p.company + ' logo'" width="32" height="32" class="partner-logo" />
+          </td>
+          <td>
+            <span class="badge bg-primary text-uppercase fs-6 py-2 px-3">{{ p.tier }}</span>
+          </td>
+          <td>
+            <a
+              class="btn btn-sm btn-outline-secondary"
+              [href]="p.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View website</a
+            >
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
